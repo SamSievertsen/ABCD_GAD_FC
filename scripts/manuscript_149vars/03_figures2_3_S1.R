@@ -186,7 +186,7 @@ check(all(focus %in% pass),'Focus outcomes not in significant omnibus family')
 # One compact legend, physically centered in the entire figure, independent of
 # which statuses are present in any individual panel. Filled white nominal dots
 # mask the colored comparison lines beneath them.
-key <- grid::legendGrob(labels=c('FDR-corrected p <= .05','Nominal p < .05 only'),
+key <- grid::legendGrob(labels=c('FDR-corrected p < .05','Nominal p < .05 only'),
   nrow=1,byrow=TRUE,pch=c(21,21),gp=grid::gpar(col='black',fill=c('black','white'),fontsize=10),
   hgap=grid::unit(1.2,'lines'))
 shared_key <- grid::grobTree(key,vp=grid::viewport(width=grid::grobWidth(key),height=grid::grobHeight(key)))
